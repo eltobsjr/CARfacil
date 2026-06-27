@@ -1,0 +1,22 @@
+# Documentação e arquivos internos
+haCARthonSecondBrain/
+CLAUDE.md
+constitution.md
+specs/
+tsconfig.tsbuildinfo
+
+# Next.js
+.next/
+out/
+
+# Node
+node_modules/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
